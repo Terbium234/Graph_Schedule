@@ -1,0 +1,20 @@
+{
+  "name": "overnight_task",
+
+  "fixed_events": [
+    {
+      "title": "アルバイト",
+      "start": "2026-06-16T10:00:00",
+      "end": "2026-06-16T18:00:00"
+    }
+  ],
+
+  "tasks": [
+    {
+      "title": "卒論執筆",
+      "duration_min": 600,
+      "deadline": "2026-06-17T12:00:00",
+      "priority": 10
+    }
+  ]
+}

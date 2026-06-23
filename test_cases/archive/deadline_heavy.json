@@ -1,0 +1,32 @@
+{
+  "name": "deadline_heavy",
+
+  "fixed_events": [
+    {
+      "title": "講義",
+      "start": "2026-06-16T09:00:00",
+      "end": "2026-06-16T16:00:00"
+    }
+  ],
+
+  "tasks": [
+    {
+      "title": "至急メール",
+      "duration_min": 20,
+      "deadline": "2026-06-16T17:00:00",
+      "priority": 10
+    },
+    {
+      "title": "課題A",
+      "duration_min": 120,
+      "deadline": "2026-06-16T18:00:00",
+      "priority": 8
+    },
+    {
+      "title": "課題B",
+      "duration_min": 180,
+      "deadline": "2026-06-17T23:59:00",
+      "priority": 3
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "impossible",
+
+  "fixed_events": [
+    {
+      "title": "終日学会",
+      "start": "2026-06-16T08:00:00",
+      "end": "2026-06-16T20:00:00"
+    }
+  ],
+
+  "tasks": [
+    {
+      "title": "レポートA",
+      "duration_min": 240,
+      "deadline": "2026-06-16T23:59:00",
+      "priority": 10
+    },
+    {
+      "title": "レポートB",
+      "duration_min": 180,
+      "deadline": "2026-06-16T23:59:00",
+      "priority": 9
+    }
+  ]
+}

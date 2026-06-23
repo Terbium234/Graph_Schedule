@@ -1,0 +1,37 @@
+{
+  "name": "multi_day",
+
+  "fixed_events": [
+    {
+      "title": "授業",
+      "start": "2026-06-16T09:00:00",
+      "end": "2026-06-16T17:00:00"
+    },
+    {
+      "title": "研究室",
+      "start": "2026-06-17T10:00:00",
+      "end": "2026-06-17T15:00:00"
+    }
+  ],
+
+  "tasks": [
+    {
+      "title": "論文執筆",
+      "duration_min": 360,
+      "deadline": "2026-06-17T23:59:00",
+      "priority": 10
+    },
+    {
+      "title": "発表資料作成",
+      "duration_min": 240,
+      "deadline": "2026-06-17T18:00:00",
+      "priority": 9
+    },
+    {
+      "title": "メール返信",
+      "duration_min": 30,
+      "deadline": "2026-06-16T23:59:00",
+      "priority": 8
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "split_task",
+
+  "fixed_events": [
+    {
+      "title": "授業",
+      "start": "2026-06-16T09:00:00",
+      "end": "2026-06-16T11:00:00"
+    },
+    {
+      "title": "研究室ミーティング",
+      "start": "2026-06-16T12:00:00",
+      "end": "2026-06-16T14:00:00"
+    },
+    {
+      "title": "TA",
+      "start": "2026-06-16T16:00:00",
+      "end": "2026-06-16T18:00:00"
+    }
+  ],
+
+  "tasks": [
+    {
+      "title": "論文執筆",
+      "duration_min": 300,
+      "deadline": "2026-06-16T23:59:00",
+      "priority": 10,
+      "splittable": true
+    },
+    {
+      "title": "メール返信",
+      "duration_min": 30,
+      "deadline": "2026-06-16T20:00:00",
+      "priority": 8
+    }
+  ]
+}
